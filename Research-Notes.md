@@ -1,3 +1,9 @@
+## Legacy Notes
+
+The last time I worked on reverse engineering the FO2 level formats, I recorded the results in [this repo](https://github.com/mrwonko/fo2re).
+
+## Level Editor Tech
+
 While I wait for [Blender Apps](https://code.blender.org/2022/11/blender-apps/), there are already [Application Templates](https://docs.blender.org/manual/en/latest/advanced/app_templates.html), which I need to investigate. 
 
 ## cdb2.gen format

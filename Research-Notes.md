@@ -1,0 +1,1 @@
+While I wait for [Blender Apps](https://code.blender.org/2022/11/blender-apps/), there are already [Application Templates](https://docs.blender.org/manual/en/latest/advanced/app_templates.html), which I need to investigate. 
